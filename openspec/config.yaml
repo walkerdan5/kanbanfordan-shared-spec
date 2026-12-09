@@ -1,4 +1,4 @@
-schema: spec-driven
+schema: shared-specs-only
 
 context: |
   Shared, cross-cutting specifications for Kanban for Dan. 
